@@ -1,0 +1,15 @@
+<Application x:Class="FPBooster.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/FPBooster;component/UI/Themes/MidnightBlue.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/FPBooster;component/UI/Styles/Buttons.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/FPBooster;component/UI/Styles/Text.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/FPBooster;component/UI/Styles/Cards.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/FPBooster;component/UI/GlobalResources.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

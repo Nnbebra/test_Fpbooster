@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>FPBooster</AssemblyName>
+    
+    <Nullable>disable</Nullable> 
+    
+    <ImplicitUsings>enable</ImplicitUsings>
+    <StartupObject>FPBooster.Program</StartupObject>
+    
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="HtmlAgilityPack" Version="1.11.71" />
+    <PackageReference Include="System.Management" Version="10.0.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    
+    <Resource Include="UI\Resources\**\*.png" />
+    <Resource Include="UI\Resources\**\*.jpg" />
+    <Resource Include="UI\Resources\**\*.gif" />
+    <Resource Include="UI\Resources\icon.ico" /> 
+    
+  </ItemGroup>
+
+</Project>
